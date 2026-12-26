@@ -508,3 +508,7 @@ func (c *safeCodec) DecodeUpdateCountRequest(ctx context.Context, update *telegr
     }, nil
 }
 ```
+
+## License
+
+**protoc-gen-route** is released under the MIT license. [See LICENSE](LICENSE) for details.
